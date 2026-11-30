@@ -1,0 +1,38 @@
+{
+  "report_date": "2026-11-30",
+  "date_range_start": "2026-11-23",
+  "date_range_end": "2026-11-29",
+  "total_fetched": 830,
+  "total_matched": 185,
+  "by_source": {
+    "biorxiv": 4,
+    "arxiv": 180,
+    "medrxiv": 1
+  },
+  "top_papers": [
+    "PhyloRender: an interactive and agent-ready package for reproducible phylogenetic visualization",
+    "An AI agent guides a pipeline for selective protein interaction inhibitors from discovery across targets to preclinical evaluation",
+    "EM-Claw: An Experience-Grounded Language-Model Agent for Auto Cryo-EM Single-Particle Analysis",
+    "ModFormer: A unified structure-aware model of transcriptome-wide A-to-I RNA editing",
+    "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+    "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
+    "What Does an Agent-Run Clinic Cost? Protocol for a Prospective Observational Study of the Compute Cost of Completed Work in a Clinical Agent Fleet"
+  ],
+  "keywords_used": [
+    "agentic AI",
+    "multi-agent system",
+    "multi-agent",
+    "AI agent",
+    "autonomous agent",
+    "LLM agent",
+    "agent framework",
+    "tool-use",
+    "function calling",
+    "agent orchestration",
+    "agent collaboration",
+    "reasoning agent"
+  ]
+}
