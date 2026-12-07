@@ -1,0 +1,36 @@
+{
+  "report_date": "2026-12-07",
+  "date_range_start": "2026-11-30",
+  "date_range_end": "2026-12-06",
+  "total_fetched": 850,
+  "total_matched": 172,
+  "by_source": {
+    "arxiv": 169,
+    "medrxiv": 2,
+    "biorxiv": 1
+  },
+  "top_papers": [
+    "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation",
+    "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "AI Agents Can Self-Govern",
+    "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+    "Single-Call versus Multi-Agent Large Language Models for Differential Diagnosis Across Clinical Input Types: An Offline Diagnostic Evaluation",
+    "RESCUE: An end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR",
+    "Towards automated development of computational biology methods"
+  ],
+  "keywords_used": [
+    "agentic AI",
+    "multi-agent system",
+    "multi-agent",
+    "AI agent",
+    "autonomous agent",
+    "LLM agent",
+    "agent framework",
+    "tool-use",
+    "function calling",
+    "agent orchestration",
+    "agent collaboration",
+    "reasoning agent"
+  ]
+}
