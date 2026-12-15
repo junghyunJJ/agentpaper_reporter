@@ -1,0 +1,38 @@
+{
+  "report_date": "2026-12-15",
+  "date_range_start": "2026-12-08",
+  "date_range_end": "2026-12-14",
+  "total_fetched": 827,
+  "total_matched": 175,
+  "by_source": {
+    "arxiv": 170,
+    "biorxiv": 3,
+    "medrxiv": 2
+  },
+  "top_papers": [
+    "ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems",
+    "How Local Proposal Policies Affect Block Admission, Throughput, and Replica Agreement in a Simulated Ledger",
+    "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems",
+    "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+    "A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase",
+    "Distinct encoding of social competition by nucleus accumbens and prefrontal cortical dopamine signals",
+    "PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments",
+    "Improved global accuracy in RNA structure prediction with Nucleo",
+    "MERIT: Multi-agent EHR-grounded Risk Identification and Tailored Care for Early Cognitive Decline in Primary Care",
+    "VERITUM: An agentic workflow for complete, reproducible, and citation-verified evidence reports on tumor variants"
+  ],
+  "keywords_used": [
+    "agentic AI",
+    "multi-agent system",
+    "multi-agent",
+    "AI agent",
+    "autonomous agent",
+    "LLM agent",
+    "agent framework",
+    "tool-use",
+    "function calling",
+    "agent orchestration",
+    "agent collaboration",
+    "reasoning agent"
+  ]
+}
